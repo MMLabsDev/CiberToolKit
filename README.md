@@ -3,6 +3,7 @@ SPDX-License-Identifier: MIT
 
 Una herramienta de usos múltiples para facilitar tareas de ciberseguridad y automatización de tareas relacionadas a la ciberseguridad.
 > Nota🚧: Aún en mantenimiento...
+> **Aunque...** le daré los toques finales cuando ya domine mejor las librerías estas que aún me cuesta entender :)
 ---
 ## Características
 
