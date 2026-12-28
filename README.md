@@ -25,6 +25,7 @@ Una herramienta de usos múltiples para facilitar tareas de ciberseguridad y aut
 * Rich _(Aunque ya lo haré independiente)_
 * pyperclip
 * VScode
+* Claude _(Para explicaciones)_
 ---
 ## 🔖 Nota:
 * Este programa solo ha sido experimentado en versiones mayores a windows 10.
