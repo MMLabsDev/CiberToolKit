@@ -22,7 +22,7 @@ Una herramienta de usos múltiples para facilitar tareas de ciberseguridad y aut
 
 * Python 3
 * requests
-* Rich
+* Rich _(Aunque ya lo haré independiente)_
 * pyperclip
 * VScode
 ---
